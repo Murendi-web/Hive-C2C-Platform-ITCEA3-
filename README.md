@@ -3,7 +3,6 @@
 Hive is a lightweight peer-to-peer e-commerce marketplace built specifically for community asset trading. The system is written entirely in native code to bypass the heavy layout shifts, configuration overhead, and execution limits typical of heavy CMS tools.
 
 ## Live Deployment & Submission
-* **Production Link:** [http://hivesa.site.je](http://hivesa.site.je)
 * **Academic Submission:** Module ITCEA3 — Deliverable 2
 * **Developer:** Murendeni Mukhethwa Nelwamondo
 
